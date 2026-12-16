@@ -1,6 +1,6 @@
 ---
 title: "SI su Energy and Buildings (Elsevier)"
-date: 2026-09-22 08:54:03
+date: 2026-09-22 08:54:03 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/09/EeB.png"
 ---

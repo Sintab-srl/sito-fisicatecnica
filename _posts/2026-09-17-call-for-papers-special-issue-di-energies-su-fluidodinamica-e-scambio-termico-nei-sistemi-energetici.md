@@ -1,6 +1,6 @@
 ---
 title: "Call for Papers: Special Issue di Energies su fluidodinamica e scambio termico nei sistemi energetici"
-date: 2026-09-17 15:00:41
+date: 2026-09-17 15:00:41 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/09/Fluidodinamica.jpg"
 ---

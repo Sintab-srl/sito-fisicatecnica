@@ -1,6 +1,6 @@
 ---
 title: "Borsa di dottorato dedicata ai sistemi energetici ibridi e agli Small Modular Reactors"
-date: 2026-07-28 15:12:28
+date: 2026-07-28 15:12:28 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2026/07/unict.png"
 ---

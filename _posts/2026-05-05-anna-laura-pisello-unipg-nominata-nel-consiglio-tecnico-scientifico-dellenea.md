@@ -1,6 +1,6 @@
 ---
 title: "Anna Laura Pisello (UNIPG) nominata nel Consiglio Tecnico-Scientifico dell’ENEA"
-date: 2026-05-05 16:33:47
+date: 2026-05-05 16:33:47 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/05/CTS-ENEA.jpg"
 ---

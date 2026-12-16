@@ -1,6 +1,6 @@
 ---
 title: "Giornata della Fisica Tecnica Italiana – 22 Gennaio 2027"
-date: 2026-12-15 18:30:34
+date: 2026-12-15 18:30:34 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2026/12/Immagine5.png"
 ---

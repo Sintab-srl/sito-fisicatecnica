@@ -1,6 +1,6 @@
 ---
 title: "Associazione della Fisica Tecnica Italiana – Elezione del Presidente e del Consiglio per il triennio 2026-2028"
-date: 2026-01-27 10:30:10
+date: 2026-01-27 10:30:10 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.lg_.jpg"
 ---

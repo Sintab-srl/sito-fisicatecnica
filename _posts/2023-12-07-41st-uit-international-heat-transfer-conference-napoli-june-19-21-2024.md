@@ -1,6 +1,6 @@
 ---
 title: "41ST UIT INTERNATIONAL HEAT TRANSFER CONFERENCE NAPOLI JUNE 19-21, 2024"
-date: 2023-12-07 18:52:00
+date: 2023-12-07 18:52:00 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2023/12/2956.jpg"
 ---

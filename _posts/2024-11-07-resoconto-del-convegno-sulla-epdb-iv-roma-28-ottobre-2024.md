@@ -1,6 +1,6 @@
 ---
 title: "Resoconto del convegno sulla EPDB IV – Roma 28 ottobre 2024"
-date: 2024-11-07 04:55:27
+date: 2024-11-07 04:55:27 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2024/11/image002.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Convegno sulla EPDB IV – Roma 28 ottobre 2024"
-date: 2024-09-24 16:33:33
+date: 2024-09-24 16:33:33 +0000
 categories: ["Congressi", "News"]
 image: "/wp-content/uploads/2024/09/2150439371.jpg"
 ---

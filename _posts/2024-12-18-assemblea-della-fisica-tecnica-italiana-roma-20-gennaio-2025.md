@@ -1,6 +1,6 @@
 ---
 title: "Assemblea della Fisica Tecnica Italiana – Roma, 20 gennaio 2025"
-date: 2024-12-18 09:21:30
+date: 2024-12-18 09:21:30 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2024/12/3412.jpg"
 ---

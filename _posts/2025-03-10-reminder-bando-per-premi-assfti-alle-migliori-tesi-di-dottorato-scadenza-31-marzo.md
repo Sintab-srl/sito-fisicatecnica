@@ -1,6 +1,6 @@
 ---
 title: "REMINDER Bando per premi AssFTI alle migliori tesi di dottorato- Scadenza: 31 marzo"
-date: 2025-03-10 17:59:48
+date: 2025-03-10 17:59:48 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.lg_.jpg"
 ---

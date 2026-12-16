@@ -1,6 +1,6 @@
 ---
 title: "Stefano Corgnati e Giuseppe Peter Vanoli eletti nella Giunta della CRUI"
-date: 2025-12-21 20:08:51
+date: 2025-12-21 20:08:51 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/12/ChatGPT-Image-21-dic-2025-21_10_02.png"
 ---

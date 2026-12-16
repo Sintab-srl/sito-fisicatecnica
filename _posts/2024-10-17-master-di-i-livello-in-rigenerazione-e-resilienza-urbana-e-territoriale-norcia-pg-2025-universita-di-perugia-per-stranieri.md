@@ -1,6 +1,6 @@
 ---
 title: "Master di I livello in rigenerazione e resilienza urbana e territoriale – NORCIA (PG) – 2025 – Università di Perugia per stranieri"
-date: 2024-10-17 11:41:10
+date: 2024-10-17 11:41:10 +0000
 categories: ["Master", "Master di I Livello"]
 image: "/wp-content/uploads/2024/10/241008-master-rigenerazione_page-0001.jpg"
 ---

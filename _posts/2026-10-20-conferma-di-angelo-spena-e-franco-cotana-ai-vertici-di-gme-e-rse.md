@@ -1,6 +1,6 @@
 ---
 title: "Conferma di Angelo Spena e Franco Cotana ai vertici di GME e RSE"
-date: 2026-10-20 09:41:46
+date: 2026-10-20 09:41:46 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/10/default-scaled.jpg"
 ---

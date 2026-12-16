@@ -1,6 +1,6 @@
 ---
 title: "Invito a candidarsi come revisori esterni per la VQR 2020-2024"
-date: 2025-04-29 18:10:50
+date: 2025-04-29 18:10:50 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/04/anvur.png"
 ---

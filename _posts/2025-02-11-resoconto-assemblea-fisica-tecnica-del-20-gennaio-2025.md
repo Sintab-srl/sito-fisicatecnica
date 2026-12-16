@@ -1,6 +1,6 @@
 ---
 title: "Resoconto Assemblea Fisica Tecnica del 20 gennaio 2025"
-date: 2025-02-11 18:58:39
+date: 2025-02-11 18:58:39 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/speaker-business-conference-presentation-audience-conference-hall-scaled.jpg"
 ---

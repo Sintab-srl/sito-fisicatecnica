@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 201"
-date: 2013-09-13 08:56:00
+date: 2013-09-13 08:56:00 +0000
 categories: []
 image: "/wp-content/uploads/2024/11/1328.jpg"
 ---

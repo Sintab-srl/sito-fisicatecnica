@@ -1,6 +1,6 @@
 ---
 title: "Save the date – Assemblea della Fisica Tecnica – Benevento, giovedì 11 settembre 2025"
-date: 2025-07-24 11:16:13
+date: 2025-07-24 11:16:13 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/07/auditorium-santagostino-bn.jpg"
 ---

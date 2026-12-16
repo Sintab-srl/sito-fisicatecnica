@@ -1,6 +1,6 @@
 ---
 title: "21th UIT Summer School"
-date: 2026-02-27 09:38:36
+date: 2026-02-27 09:38:36 +0000
 categories: ["Scuole"]
 image: "/wp-content/uploads/2026/02/Certosa_Pontignano.jpg"
 ---

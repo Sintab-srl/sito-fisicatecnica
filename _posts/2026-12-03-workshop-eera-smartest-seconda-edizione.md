@@ -1,6 +1,6 @@
 ---
 title: "Workshop EERA – SMARTEST – Seconda edizione"
-date: 2026-12-03 20:44:23
+date: 2026-12-03 20:44:23 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/12/Banner.png"
 ---

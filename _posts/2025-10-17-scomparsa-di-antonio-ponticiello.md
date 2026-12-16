@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa di Antonio Ponticiello"
-date: 2025-10-17 09:02:43
+date: 2025-10-17 09:02:43 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

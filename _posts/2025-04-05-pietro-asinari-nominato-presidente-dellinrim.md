@@ -1,6 +1,6 @@
 ---
 title: "Pietro Asinari nominato Presidente dell’INRiM"
-date: 2025-04-05 05:11:09
+date: 2025-04-05 05:11:09 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/04/asinari.jpeg"
 ---

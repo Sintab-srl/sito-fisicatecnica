@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa di Vincenzo Franzitta"
-date: 2026-08-24 06:24:48
+date: 2026-08-24 06:24:48 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

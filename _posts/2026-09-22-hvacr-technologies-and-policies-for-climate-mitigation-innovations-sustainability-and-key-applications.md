@@ -1,6 +1,6 @@
 ---
 title: "HVACR Technologies and Policies for Climate Mitigation: Innovations, Sustainability, and Key Applications"
-date: 2026-09-22 08:48:38
+date: 2026-09-22 08:48:38 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/09/HVACR.png"
 ---

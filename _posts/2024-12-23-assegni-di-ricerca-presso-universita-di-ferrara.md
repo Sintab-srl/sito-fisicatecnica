@@ -1,6 +1,6 @@
 ---
 title: "Assegni di ricerca presso Università di Ferrara"
-date: 2024-12-23 14:38:20
+date: 2024-12-23 14:38:20 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2024/07/unife-e1721839181272.jpg"
 ---

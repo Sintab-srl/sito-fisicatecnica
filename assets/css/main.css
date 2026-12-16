@@ -44,6 +44,7 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 
 /* ---------- home ---------- */
 .eroe { position: relative; min-height: 620px; display: flex; align-items: center; color: #fff; background: #222 url(/wp-content/uploads/2024/01/27834.jpg) center / cover no-repeat; }
+.eroe .contenitore { width: 100%; }
 .eroe h1 { color: #fff; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.1; max-width: 640px; margin: 0 0 28px; text-shadow: 0 2px 20px rgba(0, 0, 0, .25); }
 .btn { display: inline-block; background: var(--blu); color: #fff; text-decoration: none; font-weight: 500; padding: 14px 32px; border-radius: 2px; transition: background .2s; }
 .btn:hover { background: var(--notte); color: #fff; }

@@ -1,6 +1,6 @@
 ---
 title: "Bando per premi AssFTI alle migliori tesi di dottorato"
-date: 2025-02-14 09:19:34
+date: 2025-02-14 09:19:34 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.jpg"
 ---

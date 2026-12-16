@@ -1,6 +1,6 @@
 ---
 title: "The 11th AIGE/IIETA International Conference and the 21th AIGE 2026 Conference, Cagliari, June 2026"
-date: 2026-01-30 21:22:52
+date: 2026-01-30 21:22:52 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/11/UNICA-ingegneria.jpg"
 ---

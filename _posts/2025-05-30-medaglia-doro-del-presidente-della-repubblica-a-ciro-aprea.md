@@ -1,6 +1,6 @@
 ---
 title: "Medaglia d’oro del Presidente della Repubblica a Ciro Aprea"
-date: 2025-05-30 17:16:04
+date: 2025-05-30 17:16:04 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/05/PHOTO-2025-05-03-10-44-13.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "42nd UIT International Heat Transfer Conference FIRENZE June 2025"
-date: 2024-11-03 08:21:00
+date: 2024-11-03 08:21:00 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2024/11/uit2025.png"
 ---

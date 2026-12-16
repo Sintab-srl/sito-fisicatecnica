@@ -1,6 +1,6 @@
 ---
 title: "Opportunità di finanziamento di progetti di ricerca"
-date: 2025-01-22 07:37:31
+date: 2025-01-22 07:37:31 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2025/01/84075.jpg"
 ---

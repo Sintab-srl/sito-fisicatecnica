@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2017"
-date: 2017-09-13 19:10:00
+date: 2017-09-13 19:10:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/speaker-business-conference-presentation-audience-conference-hall-scaled.jpg"
 ---

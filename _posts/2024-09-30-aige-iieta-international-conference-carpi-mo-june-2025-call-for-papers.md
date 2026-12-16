@@ -1,6 +1,6 @@
 ---
 title: "AIGE/IIETA International conference – Carpi (MO) – June 2025 – CALL FOR PAPERS"
-date: 2024-09-30 11:40:28
+date: 2024-09-30 11:40:28 +0000
 categories: ["Congressi", "News"]
 image: "/wp-content/uploads/2024/09/2148829266.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Croce di bronzo al maggiore Ciro Aprea"
-date: 2024-11-06 18:59:30
+date: 2024-11-06 18:59:30 +0000
 categories: []
 image: "/wp-content/uploads/2024/11/forzearmate.png"
 ---

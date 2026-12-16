@@ -1,6 +1,6 @@
 ---
 title: "54° Convegno Internazionale AiCARR – Milano, marzo 2026"
-date: 2025-11-19 15:23:05
+date: 2025-11-19 15:23:05 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/11/aicarr.png"
 ---

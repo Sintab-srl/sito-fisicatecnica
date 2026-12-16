@@ -1,6 +1,6 @@
 ---
 title: "XXXV Congresso Nazionale CIRIAF – Università di Perugia, 7-8 aprile 2025"
-date: 2025-03-27 18:42:04
+date: 2025-03-27 18:42:04 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/03/INGEGNERIA-UNIPG-scaled.jpg"
 ---

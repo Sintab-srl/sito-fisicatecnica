@@ -1,6 +1,6 @@
 ---
 title: "Documenti presentati all’Assemblea della Fisica Tecnica Italiana – Benevento, giovedì 11 settembre 2025"
-date: 2025-09-18 14:41:13
+date: 2025-09-18 14:41:13 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/09/auditorium-santagostino-bn-1.jpg"
 ---

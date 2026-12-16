@@ -1,6 +1,6 @@
 ---
 title: "Convocazione dell’Assemblea annuale dell’Associazione della Fisica Tecnica Italiana"
-date: 2023-08-09 16:29:00
+date: 2023-08-09 16:29:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2024/07/31-e1721838561973.jpg"
 ---

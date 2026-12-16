@@ -1,6 +1,6 @@
 ---
 title: "Call for Abstracts VCH 2027"
-date: 2026-09-07 07:30:14
+date: 2026-09-07 07:30:14 +0000
 categories: []
 image: "/wp-content/uploads/2026/09/VHC.png"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2016"
-date: 2016-09-14 07:37:00
+date: 2016-09-14 07:37:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/rear-view-audience-listening-speakers-stage-conference-hall-seminar-meeting-scaled.jpg"
 ---

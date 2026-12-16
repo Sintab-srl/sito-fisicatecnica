@@ -1,6 +1,6 @@
 ---
 title: "AIVC Conference"
-date: 2026-12-10 12:17:27
+date: 2026-12-10 12:17:27 +0000
 categories: ["Congressi", "News"]
 image: "/wp-content/uploads/2026/12/AIVC47.png"
 ---

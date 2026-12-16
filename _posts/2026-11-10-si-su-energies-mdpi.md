@@ -1,6 +1,6 @@
 ---
 title: "SI su Energies (MDPI)"
-date: 2026-11-10 11:10:57
+date: 2026-11-10 11:10:57 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/11/energies.png"
 ---

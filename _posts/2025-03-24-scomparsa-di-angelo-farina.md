@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa di Angelo Farina"
-date: 2025-03-24 10:24:52
+date: 2025-03-24 10:24:52 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

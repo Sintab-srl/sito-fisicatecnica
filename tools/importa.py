@@ -165,7 +165,7 @@ def articoli():
         fm = [
             "---",
             f"title: {q(titolo)}",
-            f"date: {d.strftime('%Y-%m-%d %H:%M:%S')}",  # ora come la mostrava WordPress (fuso del sito: Europe/Rome)
+            f"date: {d.strftime('%Y-%m-%d %H:%M:%S')} +0000",  # WordPress era impostato su UTC (date == date_gmt)
             f"categories: {q(cats)}",
         ]
         if img:

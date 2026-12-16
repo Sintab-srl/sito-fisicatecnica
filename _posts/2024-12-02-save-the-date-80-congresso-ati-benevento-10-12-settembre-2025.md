@@ -1,6 +1,6 @@
 ---
 title: "Save the date – 80° Congresso ATI – Benevento, 10-12 settembre 2025"
-date: 2024-12-02 16:32:47
+date: 2024-12-02 16:32:47 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2024/12/benevento.jpg"
 ---

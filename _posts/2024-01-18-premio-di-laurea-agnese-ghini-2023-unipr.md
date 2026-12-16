@@ -1,6 +1,6 @@
 ---
 title: "PREMIO DI LAUREA AGNESE GHINI 2023 – UNIPR"
-date: 2024-01-18 17:40:34
+date: 2024-01-18 17:40:34 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2024/01/27834.jpg"
 ---

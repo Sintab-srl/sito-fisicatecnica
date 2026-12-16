@@ -1,6 +1,6 @@
 ---
 title: "Prestigioso riconoscimento per Angelo Farina di Uniparma"
-date: 2024-09-16 11:42:22
+date: 2024-09-16 11:42:22 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2024/09/parma.jpg"
 ---

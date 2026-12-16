@@ -1,6 +1,6 @@
 ---
 title: "Progetto di ricerca sullo stoccaggio dell’idrogeno finanziato a UNIPG"
-date: 2025-08-28 07:40:23
+date: 2025-08-28 07:40:23 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/08/silosh2.jpg"
 ---

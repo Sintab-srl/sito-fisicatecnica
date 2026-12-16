@@ -1,6 +1,6 @@
 ---
 title: "Marcello Iasiello eletto nell’Executive Committee dell’ICHMT"
-date: 2026-08-21 06:25:20
+date: 2026-08-21 06:25:20 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/08/iasiello.png"
 ---

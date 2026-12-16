@@ -1,6 +1,6 @@
 ---
 title: "ITC Construction Days 2026"
-date: 2026-08-31 10:58:32
+date: 2026-08-31 10:58:32 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/08/cd2026.png"
 ---

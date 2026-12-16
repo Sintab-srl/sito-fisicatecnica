@@ -1,6 +1,6 @@
 ---
 title: "Due nuovi appuntamenti UIT – Unione Italiana Termofluidodinamica"
-date: 2026-11-03 07:36:41
+date: 2026-11-03 07:36:41 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/11/logo_UIT_vettoriale.svg"
 ---

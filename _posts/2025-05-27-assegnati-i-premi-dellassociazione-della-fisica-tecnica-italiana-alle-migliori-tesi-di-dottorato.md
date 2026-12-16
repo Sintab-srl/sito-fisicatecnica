@@ -1,6 +1,6 @@
 ---
 title: "Assegnati i premi dell’Associazione della Fisica Tecnica Italiana alle migliori tesi di dottorato"
-date: 2025-05-27 14:37:04
+date: 2025-05-27 14:37:04 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.lg_.jpg"
 ---

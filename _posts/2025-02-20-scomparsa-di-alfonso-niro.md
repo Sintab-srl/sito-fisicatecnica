@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa di Alfonso Niro"
-date: 2025-02-20 19:23:54
+date: 2025-02-20 19:23:54 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

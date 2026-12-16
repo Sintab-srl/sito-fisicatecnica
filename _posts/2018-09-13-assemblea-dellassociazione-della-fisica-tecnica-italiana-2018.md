@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2018"
-date: 2018-09-13 16:53:00
+date: 2018-09-13 16:53:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/business-conference-event-background-scaled.jpg"
 ---

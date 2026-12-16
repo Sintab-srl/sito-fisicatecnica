@@ -1,6 +1,6 @@
 ---
 title: "Livio de Santoli nominato componente del Collegio di ARERA"
-date: 2025-12-10 11:24:08
+date: 2025-12-10 11:24:08 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/12/De_santoli_1200-e1688986343533-1200x630-1-1200x630-1.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MNHMT2027, Napoli 2027-deadline extended"
-date: 2026-03-23 11:53:19
+date: 2026-03-23 11:53:19 +0000
 categories: []
 image: "/wp-content/uploads/2026/03/Napoli-FedericoIIjpg-1.jpg"
 ---

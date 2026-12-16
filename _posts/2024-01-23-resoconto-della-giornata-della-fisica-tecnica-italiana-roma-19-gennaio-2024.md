@@ -1,6 +1,6 @@
 ---
 title: "Resoconto della giornata della fisica tecnica italiana Roma, 19 gennaio 2024"
-date: 2024-01-23 16:18:00
+date: 2024-01-23 16:18:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2024/01/217494-e1721838129959.jpg"
 ---

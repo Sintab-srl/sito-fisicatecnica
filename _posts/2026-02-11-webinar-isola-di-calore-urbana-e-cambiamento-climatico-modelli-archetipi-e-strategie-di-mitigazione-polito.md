@@ -1,6 +1,6 @@
 ---
 title: "Webinar “Isola di calore urbana e cambiamento climatico: modelli, archetipi e strategie di mitigazione”, POLITO"
-date: 2026-02-11 10:41:24
+date: 2026-02-11 10:41:24 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/11/politecnico.jpg"
 ---

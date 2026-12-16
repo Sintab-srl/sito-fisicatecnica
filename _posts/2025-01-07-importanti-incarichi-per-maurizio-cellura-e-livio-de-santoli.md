@@ -1,6 +1,6 @@
 ---
 title: "Importanti incarichi per Maurizio Cellura e Livio de Santoli"
-date: 2025-01-07 18:01:15
+date: 2025-01-07 18:01:15 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/01/RUS2.png"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Giuseppe Peter Vanoli eletto Rettore dell’Università del Molise per i prossimi 6 anni"
-date: 2025-04-10 13:08:19
+date: 2025-04-10 13:08:19 +0000
 categories: []
 image: "/wp-content/uploads/2025/04/Vanoli.jpg"
 ---

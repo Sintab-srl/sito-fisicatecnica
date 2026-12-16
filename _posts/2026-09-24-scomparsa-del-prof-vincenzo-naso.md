@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa del Prof. Vincenzo Naso"
-date: 2026-09-24 15:22:29
+date: 2026-09-24 15:22:29 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

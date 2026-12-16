@@ -1,6 +1,6 @@
 ---
 title: "Giornata di studio “CER per lo sviluppo dei territori”, MILIS (OR), 16 febbraio 2026,"
-date: 2026-01-30 21:19:32
+date: 2026-01-30 21:19:32 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/11/UNICA-ingegneria.jpg"
 ---

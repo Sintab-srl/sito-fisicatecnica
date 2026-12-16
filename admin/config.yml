@@ -51,7 +51,7 @@ collections:
       - label: Data di pubblicazione
         name: date
         widget: datetime
-        format: 'YYYY-MM-DD HH:mm:ss'
+        format: 'YYYY-MM-DD HH:mm:ss ZZ'   # con il fuso (+0100/+0200): senza, YAML la leggerebbe come UTC
         date_format: 'DD/MM/YYYY'
         time_format: 'HH:mm'
       - label: Sezione

@@ -1,6 +1,6 @@
 ---
 title: "Premio AiCARR per Tesi di Laurea 2025"
-date: 2025-09-23 10:34:34
+date: 2025-09-23 10:34:34 +0000
 categories: []
 image: "/wp-content/uploads/2025/09/aicarr.png"
 ---

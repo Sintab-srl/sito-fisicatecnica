@@ -1,6 +1,6 @@
 ---
 title: "Convocazione dell’Assemblea Ordinaria dei Soc"
-date: 2026-07-13 17:25:56
+date: 2026-07-13 17:25:56 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.jpg"
 ---

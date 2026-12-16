@@ -1,6 +1,6 @@
 ---
 title: "Romano Borchiellini eletto Presidente del Comitato Termotecnico Italiano (CTI)"
-date: 2025-05-09 07:28:49
+date: 2025-05-09 07:28:49 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/05/borghiellini.jpg"
 ---

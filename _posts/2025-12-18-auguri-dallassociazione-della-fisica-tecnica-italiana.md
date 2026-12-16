@@ -1,6 +1,6 @@
 ---
 title: "Auguri dall’Associazione della Fisica Tecnica Italiana"
-date: 2025-12-18 12:29:57
+date: 2025-12-18 12:29:57 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/12/ChatGPT-Image-18-dic-2025-13_37_05.png"
 ---

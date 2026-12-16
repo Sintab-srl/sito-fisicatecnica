@@ -1,6 +1,6 @@
 ---
 title: "Rita Mastrullo nominata Presidente dell’Azienda Napoletana Mobilità (ANM)"
-date: 2025-04-07 10:08:34
+date: 2025-04-07 10:08:34 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/04/mastrullo.jpg"
 ---

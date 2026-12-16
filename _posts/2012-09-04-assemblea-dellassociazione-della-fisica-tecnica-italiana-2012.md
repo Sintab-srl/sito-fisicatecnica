@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2012"
-date: 2012-09-04 08:59:00
+date: 2012-09-04 08:59:00 +0000
 categories: []
 image: "/wp-content/uploads/2024/11/61.jpg"
 ---

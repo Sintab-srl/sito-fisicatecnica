@@ -1,6 +1,6 @@
 ---
 title: "Special issue di Energies “Advanced Offshore Renewable Energy Technology”"
-date: 2026-02-17 08:26:46
+date: 2026-02-17 08:26:46 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/02/energies-logo_vect.png"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Assegno di ricerca presso Università di Catania"
-date: 2024-10-11 13:03:09
+date: 2024-10-11 13:03:09 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2024/10/2942.jpg"
 ---

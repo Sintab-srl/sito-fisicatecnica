@@ -1,6 +1,6 @@
 ---
 title: "SAVE THE DATE – XIII Scuola Estiva della Fisica Tecnica"
-date: 2025-01-31 08:54:03
+date: 2025-01-31 08:54:03 +0000
 categories: ["Scuole"]
 image: "/wp-content/uploads/2025/01/fisica-tecnica-per-la-sistenibilita.png"
 ---

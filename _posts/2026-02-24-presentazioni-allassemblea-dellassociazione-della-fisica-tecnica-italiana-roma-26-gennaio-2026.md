@@ -1,6 +1,6 @@
 ---
 title: "Presentazioni all’Assemblea dell’Associazione della Fisica Tecnica Italiana – Roma, 26 gennaio 2026"
-date: 2026-02-24 10:46:08
+date: 2026-02-24 10:46:08 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/02/FTI-rgb.lg_.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Premio UIT 2026 per la migliore tesi magistrale"
-date: 2026-01-11 17:18:22
+date: 2026-01-11 17:18:22 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2026/01/logo-uit.png"
 ---

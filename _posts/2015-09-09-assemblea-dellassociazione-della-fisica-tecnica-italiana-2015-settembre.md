@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2015 (Settembre)"
-date: 2015-09-09 08:47:05
+date: 2015-09-09 08:47:05 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2024/11/2150951243.jpg"
 ---

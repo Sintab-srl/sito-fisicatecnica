@@ -1,6 +1,6 @@
 ---
 title: "PREMIO UIT 2024"
-date: 2024-01-16 18:08:25
+date: 2024-01-16 18:08:25 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2024/01/2150787094.jpg"
 ---

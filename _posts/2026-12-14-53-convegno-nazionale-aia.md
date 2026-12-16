@@ -1,6 +1,6 @@
 ---
 title: "53° Convegno nazionale AIA"
-date: 2026-12-14 09:12:00
+date: 2026-12-14 09:12:00 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/12/Immagine1.png"
 ---

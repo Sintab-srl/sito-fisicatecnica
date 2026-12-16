@@ -1,6 +1,6 @@
 ---
 title: "XIII Scuola Estiva della Fisica Tecnica Italiana, Certosa di Pontignano (SI), 30 agosto – 5 settembre 2025"
-date: 2025-03-27 18:37:40
+date: 2025-03-27 18:37:40 +0000
 categories: ["Scuole"]
 image: "/wp-content/uploads/2025/03/pontignano.jpg"
 ---

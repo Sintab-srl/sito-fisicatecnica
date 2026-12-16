@@ -1,6 +1,6 @@
 ---
 title: "Borsa di ricerca presso Università per Stranieri di Perugia"
-date: 2025-06-12 12:51:05
+date: 2025-06-12 12:51:05 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2025/06/unistrapg.jpg"
 ---

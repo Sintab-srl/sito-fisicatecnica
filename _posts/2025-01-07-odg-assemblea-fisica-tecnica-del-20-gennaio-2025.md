@@ -1,6 +1,6 @@
 ---
 title: "OdG Assemblea Fisica Tecnica del 20 gennaio 2025"
-date: 2025-01-07 18:05:24
+date: 2025-01-07 18:05:24 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2025/01/2151054271.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "SAVE THE DATE – Giornata della Fisica Tecnica – Roma, venerdì 22 gennaio 2027"
-date: 2026-10-26 14:28:51
+date: 2026-10-26 14:28:51 +0000
 categories: ["Congressi", "News"]
 image: "/wp-content/uploads/2026/10/ingegenria-LaSapienza.jpg"
 ---

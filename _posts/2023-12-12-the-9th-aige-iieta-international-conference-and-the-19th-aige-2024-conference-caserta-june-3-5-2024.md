@@ -1,6 +1,6 @@
 ---
 title: "THE 9TH AIGE/IIETA INTERNATIONAL CONFERENCE AND THE 19TH AIGE 2024 CONFERENCE CASERTA JUNE 3-5, 2024"
-date: 2023-12-12 18:45:00
+date: 2023-12-12 18:45:00 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2023/12/9437.jpg"
 ---

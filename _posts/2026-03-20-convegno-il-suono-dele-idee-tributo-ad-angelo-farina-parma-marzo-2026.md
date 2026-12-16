@@ -1,6 +1,6 @@
 ---
 title: "Convegno IL SUONO DELE IDEE, Tributo ad Angelo Farina,  Parma, marzo 2026"
-date: 2026-03-20 10:01:13
+date: 2026-03-20 10:01:13 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/03/Image.jpg"
 ---

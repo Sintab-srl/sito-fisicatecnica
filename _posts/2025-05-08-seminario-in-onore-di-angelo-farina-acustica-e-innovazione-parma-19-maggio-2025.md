@@ -1,6 +1,6 @@
 ---
 title: "Seminario in onore di Angelo Farina: Acustica e innovazione, Parma 19 maggio 2025"
-date: 2025-05-08 17:01:50
+date: 2025-05-08 17:01:50 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/05/acustica.e.innovazione.jpg"
 ---

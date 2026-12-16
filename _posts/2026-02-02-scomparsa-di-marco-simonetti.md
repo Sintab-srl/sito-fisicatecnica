@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa di Marco Simonetti"
-date: 2026-02-02 08:17:24
+date: 2026-02-02 08:17:24 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

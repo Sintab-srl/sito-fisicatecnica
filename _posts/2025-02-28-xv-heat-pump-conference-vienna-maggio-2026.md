@@ -1,6 +1,6 @@
 ---
 title: "XV Heat Pump Conference – Vienna, Maggio 2026"
-date: 2025-02-28 09:43:10
+date: 2025-02-28 09:43:10 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/02/Hofburg_ausschnitt_C-Hofburg_Vienna_ManfredSeidl-scaled.jpg"
 ---

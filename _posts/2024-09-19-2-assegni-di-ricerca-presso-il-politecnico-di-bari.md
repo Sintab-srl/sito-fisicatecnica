@@ -1,6 +1,6 @@
 ---
 title: "2 assegni di ricerca presso il Politecnico di Bari"
-date: 2024-09-19 07:04:39
+date: 2024-09-19 07:04:39 +0000
 categories: ["Borse di studio"]
 image: "/wp-content/uploads/2024/09/bari.jpeg"
 ---

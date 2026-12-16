@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2017 (Aprile)"
-date: 2017-04-13 19:00:00
+date: 2017-04-13 19:00:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/rear-view-audience-listening-speakers-stage-conference-hall-scaled.jpg"
 ---

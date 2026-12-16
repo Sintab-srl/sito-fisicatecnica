@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2022"
-date: 2023-07-28 16:35:00
+date: 2023-07-28 16:35:00 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2023/07/rear-view-audience-listening-speakers-stage-conference-hall-seminar-meeting-1-scaled.jpg"
 ---

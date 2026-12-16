@@ -1,6 +1,6 @@
 ---
 title: "Premi UIT per tesi di Laurea e Dottorato"
-date: 2025-01-29 16:48:45
+date: 2025-01-29 16:48:45 +0000
 categories: ["Premi"]
 image: "/wp-content/uploads/2025/01/fluidodinamica_.jpg"
 ---

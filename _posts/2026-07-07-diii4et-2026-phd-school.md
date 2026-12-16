@@ -1,6 +1,6 @@
 ---
 title: "𝗗𝗜𝗜𝟰𝗘𝗧 𝟮𝟬𝟮𝟲 𝗣𝗵𝗗 𝗦𝗰𝗵𝗼𝗼𝗹 – 𝗧𝗼𝘄𝗮𝗿𝗱𝘀 𝗭𝗲𝗿𝗼-𝗘𝗺𝗶𝘀𝘀𝗶𝗼𝗻𝘀 𝗦𝘂𝘀𝘁𝗮𝗶𝗻𝗮𝗯𝗹𝗲 𝗠𝗼𝗯𝗶𝗹𝗶𝘁𝘆"
-date: 2026-07-07 13:39:14
+date: 2026-07-07 13:39:14 +0000
 categories: []
 image: "/wp-content/uploads/2026/07/Summer_School_Napoli.jpg"
 ---

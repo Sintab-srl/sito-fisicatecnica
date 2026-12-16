@@ -1,6 +1,6 @@
 ---
 title: "Comunità Energetiche Rinnovabili – Milis (OR)"
-date: 2026-03-10 08:02:20
+date: 2026-03-10 08:02:20 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/03/milis_destination-2.webp"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Seminari del prof. Adrian Bejan al Politecnico di Torino"
-date: 2025-05-07 11:00:05
+date: 2025-05-07 11:00:05 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2025/05/bejan.avif"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "ReFUEL: Hydrogen and Biofuels for the defossilization"
-date: 2026-09-08 09:57:30
+date: 2026-09-08 09:57:30 +0000
 categories: ["Congressi"]
 image: "/wp-content/uploads/2026/09/magnific_a-central-large-green-cir_mEkE4pjhJQ.png"
 ---

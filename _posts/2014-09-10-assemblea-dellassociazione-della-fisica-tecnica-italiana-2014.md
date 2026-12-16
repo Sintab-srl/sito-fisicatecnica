@@ -1,6 +1,6 @@
 ---
 title: "Assemblea dell’Associazione della Fisica Tecnica Italiana 2014"
-date: 2014-09-10 08:55:00
+date: 2014-09-10 08:55:00 +0000
 categories: []
 image: "/wp-content/uploads/2024/11/253.jpg"
 ---

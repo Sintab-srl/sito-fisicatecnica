@@ -1,6 +1,6 @@
 ---
 title: "Scomparsa Prof. Gino Moncada Lo Giudice"
-date: 2026-09-19 06:58:47
+date: 2026-09-19 06:58:47 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2025/02/lutto2.jpg"
 ---

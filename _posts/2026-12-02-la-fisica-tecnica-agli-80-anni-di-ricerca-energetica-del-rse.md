@@ -1,6 +1,6 @@
 ---
 title: "La Fisica Tecnica agli 80 anni di ricerca energetica del RSE"
-date: 2026-12-02 18:25:29
+date: 2026-12-02 18:25:29 +0000
 categories: ["News"]
 image: "/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-12.51.27-scaled-e1796236153671.jpeg"
 ---

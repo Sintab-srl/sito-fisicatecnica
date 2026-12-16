@@ -1,6 +1,6 @@
 ---
 title: "FRIGO DAY-Giornata della Refrigerazione-UNIFI-6 maggio 2026"
-date: 2026-04-21 14:32:18
+date: 2026-04-21 14:32:18 +0000
 categories: []
 image: "/wp-content/uploads/2026/04/Ingegneria-UNIFI.jpg"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Master in Rigenerazione e resilienza urbana e territoriale – Università per Stranieri di Perugia"
-date: 2025-09-16 06:35:08
+date: 2025-09-16 06:35:08 +0000
 categories: []
 image: "/wp-content/uploads/2025/09/unistrapg.jpg"
 ---

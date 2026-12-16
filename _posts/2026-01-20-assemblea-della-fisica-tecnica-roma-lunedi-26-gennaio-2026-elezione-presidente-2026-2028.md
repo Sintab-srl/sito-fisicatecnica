@@ -1,6 +1,6 @@
 ---
 title: "Assemblea della Fisica Tecnica – Roma, lunedì 26 gennaio 2026 – Elezione Presidente 2026-2028"
-date: 2026-01-20 10:16:29
+date: 2026-01-20 10:16:29 +0000
 categories: ["Assemblea"]
 image: "/wp-content/uploads/2026/01/ingegenria-LaSapienza-2.jpg"
 ---
