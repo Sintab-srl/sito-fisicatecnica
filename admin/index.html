@@ -44,7 +44,11 @@
       pattern: /^\[([^\]\n]+)\]\((\/(?:assets|wp-content)\/uploads\/[^)\s]+)\)$/m,
       fromBlock: function (m) { return { testo: m[1], file: m[2] }; },
       toBlock: function (d) { return "[" + (d.testo || "Scarica il documento") + "](" + (d.file || "") + ")"; },
-      toPreview: function (d) { return '<p><a href="' + (d.file || "#") + '">' + (d.testo || "Scarica il documento") + "</a></p>"; }
+      // Anteprima come elemento React (testo con escape automatico); href solo verso i file caricati
+      toPreview: function (d) {
+        var f = /^\/(?:assets|wp-content)\/uploads\/[^\s"'<>]+$/.test(d.file || "") ? d.file : "#";
+        return h("p", {}, h("a", { href: f }, d.testo || "Scarica il documento"));
+      }
     });
   </script>
 </body>
