@@ -18,6 +18,6 @@ La giornata sarà dedicata, in particolare, allo stato dell’arte, alle sfide e
 
 <https://forms.gle/5cLBG7rHYB4GPoUe7>
 
-Si allegano la [convocazione formale dell’Assemblea](/assets/uploads/convocazi…mblea-gen2027__rev01.pdf), completa dell’ordine del giorno, e la [locandina della Giornata della Fisica Tecnica Italiana](https://www.fisicatecnica.org/wp-content/uploads/2026/12/Locandina_Giornata_Fisica_Tecnica_Italiana_2027_rev01.pdf), contenente il programma dell’iniziativa.
+Si allegano la [convocazione formale dell’Assemblea](/assets/uploads/convocazione-assemblea-gen2027__rev01.pdf), completa dell’ordine del giorno, e la [locandina della Giornata della Fisica Tecnica Italiana](https://www.fisicatecnica.org/wp-content/uploads/2026/12/Locandina_Giornata_Fisica_Tecnica_Italiana_2027_rev01.pdf), contenente il programma dell’iniziativa.
 
 Comunicato da: Sara Rainieri
