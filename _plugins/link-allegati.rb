@@ -1,12 +1,13 @@
 # Ripulisce i link negli articoli scritti dal CMS, prima che Jekyll li converta:
 # 1. "Copia URL" del CMS incolla indirizzi completi (http://localhost:4014/assets/...,
 #    https://www.fisicatecnica.org/...): diventano relativi, così funzionano ovunque.
-# 2. Nelle bozze il CMS offre solo "Copia nome": un link al solo nome di un file
-#    presente in assets/uploads (es. (locandina.pdf)) diventa /assets/uploads/locandina.pdf.
+# 2. Link relativi a un file caricato: (locandina.pdf) ("Copia nome" nelle bozze) o
+#    (assets/uploads/locandina.pdf) senza barra iniziale diventano /assets/uploads/locandina.pdf,
+#    se il file esiste in assets/uploads.
 # 3. Se una parola è stata collegata a pezzi ([locandin](x)[a](x)), i pezzi
 #    con lo stesso indirizzo vengono uniti in un solo link.
 SITO = %r{\((?:https?://(?:localhost|127\.0\.0\.1)(?::\d+)?|https?://(?:www\.)?fisicatecnica\.org)(/[^)\s]*)\)}
-NOME = %r{\]\(([^)\s/:#?]+\.[A-Za-z0-9]{2,5})\)}
+NOME = %r{\]\((?:\./)?(?:assets/uploads/)?([^)\s/:#?]+\.[A-Za-z0-9]{2,5})\)}
 PEZZI = /\[([^\]\n]*)\]\(([^)\s]+)\)\[([^\]\n]*)\]\(\2\)/
 
 Jekyll::Hooks.register :posts, :pre_render do |post|
