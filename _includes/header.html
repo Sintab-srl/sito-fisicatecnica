@@ -1,0 +1,21 @@
+<header class="testata">
+  <div class="contenitore testata-riga">
+    <a class="logo" href="/"><img src="/wp-content/uploads/2024/01/FT_logo.png" alt="Associazione della Fisica Tecnica Italiana" width="150" height="54"></a>
+    <input type="checkbox" id="menu-apri" class="menu-apri" aria-label="Apri il menu">
+    <label for="menu-apri" class="menu-pulsante" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav class="menu" aria-label="Menu principale">
+      <ul>
+        {%- for voce in site.menu %}
+        <li{% if voce.sotto %} class="ha-sotto"{% endif %}>
+          <a href="{{ voce.url }}">{{ voce.titolo }}</a>
+          {%- if voce.sotto %}
+          <ul>
+            {%- for s in voce.sotto %}<li><a href="{{ s.url }}">{{ s.titolo }}</a></li>{% endfor %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

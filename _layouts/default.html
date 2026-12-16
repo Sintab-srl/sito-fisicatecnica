@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign titolo = page.title | default: site.title -%}
+  <title>{% if page.title %}{{ page.title | strip_html }} – {{ site.title }}{% else %}{{ site.title }} – {{ site.description }}{% endif %}</title>
+  {%- assign descr = page.description | default: page.content | strip_html | normalize_whitespace | truncate: 160 -%}
+  {%- if page.url == "/" %}{% assign descr = site.description %}{% endif %}
+  <meta name="description" content="{{ descr | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ titolo | strip_html | escape }}">
+  <meta property="og:description" content="{{ descr | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.layout == 'articolo' %}article{% else %}website{% endif %}">
+  <meta property="og:image" content="{{ page.image | default: '/wp-content/uploads/2024/01/27834.jpg' | absolute_url }}">
+  <link rel="icon" href="/wp-content/uploads/2024/01/cropped-FT_logo.Square-32x32.png" sizes="32x32">
+  <link rel="icon" href="/wp-content/uploads/2024/01/cropped-FT_logo.Square-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/wp-content/uploads/2024/01/cropped-FT_logo.Square-180x180.png">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+  {% include header.html %}
+  <main>{{ content }}</main>
+  {% include footer.html %}
+</body>
+</html>

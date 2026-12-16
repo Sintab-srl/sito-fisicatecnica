@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Scrivi un articolo – Fisicatecnica.org</title>
+  <link rel="icon" href="/wp-content/uploads/2024/01/cropped-FT_logo.Square-32x32.png">
+</head>
+<body>
+  <!-- Decap CMS 3.x: configurazione in config.yml -->
+  <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    // Anteprima con lo stile del sito
+    CMS.registerPreviewStyle("/assets/css/fonts.css");
+    CMS.registerPreviewStyle("/assets/css/main.css");
+    var Anteprima = createClass({
+      render: function () {
+        var e = this.props.entry, img = e.getIn(["data", "image"]);
+        var allegati = e.getIn(["data", "allegati"]);
+        return h("div", {},
+          h("section", { className: "banner banner-articolo" },
+            h("div", { className: "contenitore stretto" }, h("h1", {}, e.getIn(["data", "title"]) || "Titolo dell'articolo"))),
+          h("article", { className: "contenuto" },
+            h("div", { className: "contenitore stretto testo" },
+              img ? h("img", { className: "articolo-img", src: this.props.getAsset(img).toString() }) : null,
+              this.props.widgetFor("body"),
+              allegati && allegati.size ? h("div", { className: "allegati" }, h("h2", {}, "Documenti"),
+                h("ul", {}, allegati.map(function (a, i) { return h("li", { key: i }, a.get("titolo")); }).toArray())) : null)));
+      }
+    });
+    CMS.registerPreviewTemplate("articoli", Anteprima);
+  </script>
+</body>
+</html>

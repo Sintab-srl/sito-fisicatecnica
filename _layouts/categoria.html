@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- comment -%} Pagina che elenca gli articoli di una categoria (page.categoria) o tutti (senza categoria). {%- endcomment -%}
+{% include banner.html %}
+<section class="contenuto">
+  <div class="contenitore">
+    {{ content }}
+    {%- if page.categoria %}
+      {%- assign articoli = site.categories[page.categoria] %}
+    {%- else %}
+      {%- assign articoli = site.posts %}
+    {%- endif %}
+    {%- if articoli and articoli.size > 0 %}
+      {% include elenco-articoli.html articoli=articoli %}
+    {%- else %}
+      <p>Al momento non ci sono articoli in questa sezione.</p>
+    {%- endif %}
+  </div>
+</section>

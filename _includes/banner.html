@@ -1,0 +1,6 @@
+<section class="banner">
+  <div class="contenitore">
+    <h1>{{ include.titolo | default: page.title }}</h1>
+    <p class="briciole"><a href="/">Home</a> <span aria-hidden="true">›</span> {% if include.genitore %}<a href="{{ include.genitore.url }}">{{ include.genitore.titolo }}</a> <span aria-hidden="true">›</span> {% endif %}<span>{{ include.titolo | default: page.title }}</span></p>
+  </div>
+</section>

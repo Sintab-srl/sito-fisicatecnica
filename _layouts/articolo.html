@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{%- assign cat = page.categories | first -%}
+{%- case cat -%}
+  {%- when "Assemblea" -%}{%- assign sezione = "/assemblea/" -%}
+  {%- when "Congressi" -%}{%- assign sezione = "/congressi/" -%}
+  {%- when "Borse di studio" -%}{%- assign sezione = "/borse-di-studio/" -%}
+  {%- when "Premi" -%}{%- assign sezione = "/premi/" -%}
+  {%- when "Scuole" -%}{%- assign sezione = "/scuole/" -%}
+  {%- else -%}{%- assign sezione = "/blog/" -%}
+{%- endcase -%}
+<section class="banner banner-articolo">
+  <div class="contenitore stretto">
+    <p class="briciole"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="{{ sezione }}">{{ cat | default: "News" }}</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="articolo-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{% include data.html data=page.date %}</time>{% if page.categories.size > 0 %} · {{ page.categories | join: ", " }}{% endif %}</p>
+  </div>
+</section>
+<article class="contenuto">
+  <div class="contenitore stretto testo">
+    {%- if page.image %}<img class="articolo-img" src="{{ page.image }}" alt="">{% endif %}
+    {{ content }}
+    {%- if page.allegati and page.allegati.size > 0 %}
+    <div class="allegati">
+      <h2>Documenti</h2>
+      <ul>
+        {%- for a in page.allegati %}
+        <li><a href="{{ a.file }}" target="_blank" rel="noopener">{{ a.titolo }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+    <p class="torna"><a href="{{ sezione }}">← Tutti gli articoli di {{ cat | default: "News" }}</a></p>
+  </div>
+</article>

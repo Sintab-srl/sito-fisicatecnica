@@ -1,0 +1,10 @@
+<div class="persone{% if include.elenco.size == 1 %} centrate{% endif %}">
+{%- for p in include.elenco %}
+  <div class="persona">
+    {% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{% endif %}
+    <img src="{{ p.foto }}" alt="{{ p.nome }}" width="150" height="150" loading="lazy">
+    <strong>{{ p.nome }}</strong>{{ p.ruolo }}
+    {% if p.link %}</a>{% endif %}
+  </div>
+{%- endfor %}
+</div>

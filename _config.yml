@@ -1,0 +1,50 @@
+title: Fisicatecnica.org
+description: Il portale della Fisica tecnica italiana
+lang: it
+url: "https://www.fisicatecnica.org"
+baseurl: ""
+timezone: Europe/Rome
+
+# Gli articoli mantengono l'indirizzo che avevano su WordPress: /<slug>/
+permalink: /:title/
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: pagina }
+  - scope: { path: "", type: posts }
+    values:
+      layout: articolo
+      render_with_liquid: false   # il testo scritto dagli autori non passa da Liquid
+
+exclude:
+  - Dockerfile
+  - nginx.conf
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - node_modules
+  - _riferimento
+  - _pagine-importate
+  - tools
+
+# Voci del menu (vedi _includes/header.html)
+menu:
+  - titolo: Associazione
+    url: /associazione/
+    sotto:
+      - { titolo: Associazione, url: /associazione/ }
+      - { titolo: Chi siamo, url: /chi-siamo/ }
+      - { titolo: Organigramma, url: /organigramma/ }
+      - { titolo: Statuto, url: /statuto/ }
+      - { titolo: Assemblea, url: /assemblea/ }
+      - { titolo: News, url: /blog/ }
+  - { titolo: Scuole, url: /scuole/ }
+  - { titolo: Congressi, url: /congressi/ }
+  - { titolo: Posizioni aperte, url: /borse-di-studio/ }
+  - { titolo: Premi, url: /premi/ }
+  - { titolo: Iscrizione, url: /iscrizione/ }
+
+email: v.dalessandro@staff.univpm.it

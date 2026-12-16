@@ -1,0 +1,94 @@
+# Pannello per scrivere gli articoli (Decap CMS). Guida: README.md, sezione "Articoli dal pannello".
+# Online: login con GitHub; ogni articolo è una pull request che pubblica solo chi la approva.
+# In locale (localhost) Decap usa il server sul disco (npx decap-server, porta 8082) al posto di GitHub.
+backend:
+  name: github
+  repo: Sintab-srl/sito-fisicatecnica
+  branch: main
+  commit_messages:
+    create: 'Nuovo articolo: {{slug}}'
+    update: 'Modifica articolo: {{slug}}'
+    delete: 'Elimina articolo: {{slug}}'
+    uploadMedia: 'Carica {{path}}'
+    deleteMedia: 'Elimina {{path}}'
+
+local_backend:
+  url: http://localhost:8082/api/v1
+
+publish_mode: editorial_workflow
+locale: it
+site_url: https://www.fisicatecnica.org
+display_url: https://www.fisicatecnica.org
+logo_url: /wp-content/uploads/2024/01/FT_logo.png
+
+# File caricati dal pannello (immagini e PDF). Quelli importati da WordPress restano in /wp-content/uploads/.
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: articoli
+    label: Articoli
+    label_singular: Articolo
+    description: >-
+      Le notizie del sito. Un articolo nuovo resta in bozza finché non lo metti "In revisione":
+      a quel punto la redazione lo controlla e lo pubblica.
+    folder: _posts
+    create: true
+    delete: false
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    preview_path: '{{slug}}/'
+    summary: '{{title}} · {{day}}/{{month}}/{{year}}'
+    sortable_fields: ['date', 'title']
+    view_filters:
+      - { label: Assemblea, field: categories, pattern: Assemblea }
+      - { label: Congressi, field: categories, pattern: Congressi }
+      - { label: News, field: categories, pattern: News }
+      - { label: Posizioni aperte, field: categories, pattern: Borse di studio }
+      - { label: Premi, field: categories, pattern: Premi }
+      - { label: Scuole, field: categories, pattern: Scuole }
+    fields:
+      - { label: Titolo, name: title, widget: string }
+      - label: Data di pubblicazione
+        name: date
+        widget: datetime
+        format: 'YYYY-MM-DD HH:mm:ss'
+        date_format: 'DD/MM/YYYY'
+        time_format: 'HH:mm'
+      - label: Sezione
+        name: categories
+        widget: select
+        multiple: true
+        min: 1
+        hint: 'Decide in quale pagina del sito compare l''articolo (oltre a News e alla home).'
+        options:
+          - { label: 'News', value: 'News' }
+          - { label: 'Assemblea', value: 'Assemblea' }
+          - { label: 'Congressi', value: 'Congressi' }
+          - { label: 'Posizioni aperte (borse di studio, assegni, dottorati)', value: 'Borse di studio' }
+          - { label: 'Premi', value: 'Premi' }
+          - { label: 'Scuole', value: 'Scuole' }
+          - { label: 'Master', value: 'Master' }
+      - label: Immagine di copertina
+        name: image
+        widget: image
+        required: false
+        hint: 'Compare nella home e in cima all''articolo. Orizzontale, almeno 1200 px di larghezza, meglio sotto 500 KB.'
+      - label: Riassunto
+        name: riassunto
+        widget: text
+        required: false
+        hint: 'Facoltativo: due o tre frasi per gli elenchi. Se resta vuoto si usa l''inizio del testo.'
+      - label: Testo
+        name: body
+        widget: markdown
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image]
+      - label: Allegati
+        name: allegati
+        widget: list
+        required: false
+        summary: '{{fields.titolo}}'
+        hint: 'Bandi, programmi, locandine in PDF: compaiono come elenco "Documenti" in fondo all''articolo.'
+        fields:
+          - { label: Titolo del documento, name: titolo, widget: string }
+          - { label: File, name: file, widget: file }

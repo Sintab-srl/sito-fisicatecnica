@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<section class="eroe">
+  <div class="contenitore">
+    <h1>Associazione della Fisica Tecnica Italiana</h1>
+    <a class="btn" href="/chi-siamo/">Chi Siamo</a>
+  </div>
+</section>
+<section class="sezione-notizie">
+  <div class="contenitore">
+    <h2 class="titolo-sezione">Notizie</h2>
+    {% assign ultimi = site.posts | slice: 0, 6 %}
+    {% include elenco-articoli.html articoli=ultimi %}
+    <p class="tutte"><a class="btn" href="/blog/">Tutte le notizie</a></p>
+  </div>
+</section>

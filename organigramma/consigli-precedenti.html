@@ -1,0 +1,19 @@
+---
+title: Consigli precedenti
+permalink: /organigramma/consigli-precedenti/
+genitore: { titolo: Organigramma, url: /organigramma/ }
+---
+{%- comment -%} Dati: _data/consigli-precedenti.yml {%- endcomment -%}
+{%- for c in site.data.consigli-precedenti %}
+<section class="consiglio-anni">
+  <h2>{{ c.anni }}</h2>
+  <div class="cariche">
+    {%- for k in c.cariche %}
+    <div>
+      <h3>{{ k.carica }}</h3>
+      <ul>{% for n in k.nomi %}<li>{{ n }}</li>{% endfor %}</ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}
