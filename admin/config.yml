@@ -89,6 +89,7 @@ collections:
         widget: markdown
         buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
         editor_components: [image, allegato]
+        sanitize_preview: true   # l'HTML scritto dagli autori non esegue script nell'anteprima di chi approva
       - label: Allegati
         name: allegati
         widget: list
