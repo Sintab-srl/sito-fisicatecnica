@@ -14,9 +14,7 @@ Si informa che l’Assemblea dell’Associazione della Fisica Tecnica Italiana a
 
 Anche quest’anno l’Assemblea si svolgerà nell’ambito della **Giornata della Fisica Tecnica Italiana**, occasione di approfondimento, aggiornamento e confronto sui temi di interesse della nostra comunità scientifica.
 
-La giornata sarà dedicata, in particolare, allo stato dell’arte, alle sfide e alle prospettive della Fisica Tecnica nella didattica, nella ricerca e nella terza missione, nonché alla sua rappresentanza negli enti e negli organismi nazionali e internazionali. 
-
-[Locandina](/assets/uploads/locandina_giornata_fisica_tecnica_italiana_2027_rev01.pdf)
+La giornata sarà dedicata, in particolare, allo stato dell’arte, alle sfide e alle prospettive della Fisica Tecnica nella didattica, nella ricerca e nella terza missione, nonché alla sua rappresentanza negli enti e negli organismi nazionali e [internazionali](assets/uploads/locandina_giornata_fisica_tecnica_italiana_2027_rev01.pdf). 
 
 **Per esigenze organizzative, si invitano caldamente tutti i soci a compilare il modulo di partecipazione entro il 12 gennaio 2027**, disponibile al seguente indirizzo:
 
