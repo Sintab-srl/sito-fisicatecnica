@@ -30,6 +30,22 @@
       }
     });
     CMS.registerPreviewTemplate("articoli", Anteprima);
+
+    // Blocco "Link a un allegato": carica (o sceglie) un file e inserisce il link nel testo.
+    // Nel Markdown diventa un normale [testo](/assets/uploads/file.pdf) su una riga sua; il pattern
+    // riconosce solo i link ai file caricati, così gli altri link restano testo normale.
+    CMS.registerEditorComponent({
+      id: "allegato",
+      label: "Link a un allegato",
+      fields: [
+        { name: "testo", label: "Testo del link", widget: "string", hint: "Es. Scarica il bando (PDF)" },
+        { name: "file", label: "File", widget: "file", choose_url: false }
+      ],
+      pattern: /^\[([^\]\n]+)\]\((\/(?:assets|wp-content)\/uploads\/[^)\s]+)\)$/m,
+      fromBlock: function (m) { return { testo: m[1], file: m[2] }; },
+      toBlock: function (d) { return "[" + (d.testo || "Scarica il documento") + "](" + (d.file || "") + ")"; },
+      toPreview: function (d) { return '<p><a href="' + (d.file || "#") + '">' + (d.testo || "Scarica il documento") + "</a></p>"; }
+    });
   </script>
 </body>
 </html>

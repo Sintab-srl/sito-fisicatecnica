@@ -88,7 +88,7 @@ collections:
         name: body
         widget: markdown
         buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
-        editor_components: [image]
+        editor_components: [image, allegato]
       - label: Allegati
         name: allegati
         widget: list
