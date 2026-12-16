@@ -5,6 +5,10 @@ backend:
   name: github
   repo: Sintab-srl/sito-fisicatecnica
   branch: main
+  # Login: servizio OAuth condiviso dei siti Sintab (repo Sintab-srl/cms-oauth, app Coolify cms-oauth).
+  base_url: https://cms-auth.sintab.it
+  # Il repository è pubblico: basta il permesso sui repository pubblici.
+  auth_scope: public_repo
   commit_messages:
     create: 'Nuovo articolo: {{slug}}'
     update: 'Modifica articolo: {{slug}}'
