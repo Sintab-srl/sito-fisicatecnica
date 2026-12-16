@@ -44,10 +44,11 @@ python3 tools/check_links.py    # link e immagini interni mancanti in _site/
 
 - `publish_mode: editorial_workflow`: ogni articolo nuovo o modificato è un branch `cms/articoli/<slug>` +
   una pull request. Stati: Bozza → In revisione → Pronto. "Pubblica" fa il merge su `main` = deploy.
-- Gli autori entrano con un account GitHub (collaboratori del repo con ruolo Write). Su `main` va la
-  protezione "pull request obbligatoria con approvazione": così possono scrivere ma solo la redazione pubblica.
-- Il login GitHub da un sito non Netlify richiede un piccolo servizio OAuth (da mettere su Coolify) e una
-  GitHub OAuth App dell'organizzazione; poi `base_url` in `admin/config.yml`. **Non ancora fatto.**
+- Gli autori entrano con un account GitHub (collaboratori del repo con ruolo Write). Protezione di `main`:
+  pull request obbligatoria e merge consentito solo a `francescolv` e `gianpaolotronca` (amministratori
+  del repo, che possono anche fare push diretti): gli autori scrivono, il loro "Pubblica" fallisce.
+- Login GitHub tramite il servizio OAuth condiviso `https://cms-auth.sintab.it` (repo `Sintab-srl/cms-oauth`,
+  app Coolify `cms-oauth`) e l'OAuth App "Sintab CMS" dell'organizzazione; `base_url` in `admin/config.yml`.
 - File caricati dal pannello: `assets/uploads/`. Campo "Allegati" per i PDF (elenco "Documenti" in fondo).
 - Il testo degli articoli non passa da Liquid (`render_with_liquid: false`): `{{ }}` scritti dagli autori
   restano testo.
