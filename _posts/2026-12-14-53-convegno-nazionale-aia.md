@@ -2,7 +2,7 @@
 title: "53° Convegno nazionale AIA"
 date: 2026-12-14 09:12:00 +0000
 categories: ["Congressi"]
-image: "/wp-content/uploads/2026/12/Immagine1.png"
+image: "/wp-content/uploads/2026/12/53-convegno-aia-2027.jpg"
 ---
 Il Convegno, organizzato dall’Associazione Italana Acustica (AIA) in collaborazione con il Dipartimento di Architettura e Disegno Industriale dell’Università degli Studi della Campania “Luigi Vanvitelli”, si svolgerà presso il Rettorato dell’Ateneo e il Complesso Monumentale del Belvedere di San Leucio – Officina Vanvitelli.
 

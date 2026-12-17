@@ -2,7 +2,7 @@
 title: "Giornata della Fisica Tecnica Italiana – 22 Gennaio 2027"
 date: 2026-12-15 18:30:34 +0000
 categories: ["Assemblea"]
-image: "/wp-content/uploads/2026/12/Immagine5.png"
+image: "/wp-content/uploads/2026/12/giornata-fisica-tecnica-2027.jpg"
 ---
 Si informa che l’Assemblea dell’Associazione della Fisica Tecnica Italiana avrà luogo **venerdì 22 gennaio 2027, dalle ore 10:30, presso la Facoltà di Ingegneria Civile e Industriale della Sapienza Università di Roma (San Pietro in Vincoli, Via Eudossiana 18, Aula 1).**
 
