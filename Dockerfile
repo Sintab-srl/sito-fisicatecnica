@@ -1,6 +1,7 @@
 # Stadio 1: Jekyll costruisce il sito. Stadio 2: nginx serve solo i file statici.
 FROM ruby:4.0-alpine AS build
-RUN apk add --no-cache build-base git
+# tzdata: senza, Jekyll ignora timezone Europe/Rome e gli articoli scritti fra mezzanotte e le 2 finiscono al giorno prima
+RUN apk add --no-cache build-base git tzdata
 WORKDIR /site
 COPY Gemfile Gemfile.lock ./
 RUN bundle config set --local without 'development' && bundle install
