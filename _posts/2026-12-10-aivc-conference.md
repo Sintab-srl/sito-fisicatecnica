@@ -11,3 +11,5 @@ Prima conferenza del nuovo periodo di attività dell’AIVC (2027–2031), l’e
 La conferenza intende creare un collegamento tra ricerca, pratica e politiche, promuovendo soluzioni innovative che migliorino la salute e il benessere degli occupanti e sostengano la transizione verso edifici a basse emissioni di carbonio e a emissioni zero. Ricercatori, professionisti, produttori, progettisti e decisori politici sono invitati a condividere nuove conoscenze, tecnologie, metodologie ed esperienze sul campo che contribuiscano a definire la prossima generazione di strategie di ventilazione resilienti, intelligenti e sostenibili per l’ambiente costruito.
 
 Per maggiori informazioni e per la *call for abstracts, papers and sessions* si prega di prendere visione all’interno del sito: <https://aivc2027conference.org/>
+
+Comunicato da: Ilaria Ballarini
